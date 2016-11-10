@@ -10,9 +10,9 @@ services:
   ports:
    - "27017:27017"
 
- mongo-manager:
+ mongodb-manager:
   build: ./
-  container_name: mongo-manager
+  container_name: mongodb-manager
   depends_on:
    - mongodb
   links:
